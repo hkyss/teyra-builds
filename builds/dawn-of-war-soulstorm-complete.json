@@ -1,0 +1,30 @@
+{
+  "format": 17,
+  "id": "dawn-of-war-soulstorm-complete",
+  "title": "Soulstorm Unbound",
+  "version": "1.0.0",
+  "authors": [{ "name": "hkyss" }],
+  "license": "GPL-3.0",
+  "description": {
+    "en": "Soulstorm without the army cap: squads and vehicles no longer count against it, units allowed only once or a few times can be built many times, and Ork units need no population.",
+    "ru": "Soulstorm без лимита армии: отряды и техника больше не занимают место в лимите, уникальные юниты можно строить много раз, а оркам не нужно население."
+  },
+  "category": "readyToPlay",
+  "gameId": "dawn-of-war-soulstorm",
+  "folder": "Soulstorm Unbound",
+  "art": {
+    "monogram": "SU",
+    "tile": "linear-gradient(140deg, #a8452a 0%, #2a1412 100%)",
+    "glow": ["#e8743c", "#e8b04a", "#7a8fa8"]
+  },
+  "mods": [
+    {
+      "name": "hkyss - No Army Limit",
+      "nexusId": 393,
+      "file": "hkyss No Army Limit 1.0",
+      "version": "1.0",
+      "expect": ["DXP2/Data/attrib/ebps/races/guard/structures/guard_hq.rgd"]
+    }
+  ],
+  "profiles": [{ "name": "Base", "mods": ["hkyss - No Army Limit"] }]
+}

@@ -1,0 +1,20 @@
+{
+  "format": 17,
+  "id": "dawn-of-war-soulstorm",
+  "title": "Foundation Build",
+  "version": "1.0.0",
+  "authors": [{ "name": "hkyss" }],
+  "license": "GPL-3.0",
+  "description": {
+    "en": "The classic Soulstorm from Steam, set up in Mod Organizer for your own mods.",
+    "ru": "Классический Soulstorm из Steam, настроенный в Mod Organizer для ваших модов."
+  },
+  "category": "advanced",
+  "gameId": "dawn-of-war-soulstorm",
+  "folder": "Foundation Build",
+  "art": {
+    "monogram": "SS",
+    "tile": "linear-gradient(140deg, #8a2a22 0%, #2a1412 100%)",
+    "glow": ["#d0573c", "#e8b04a", "#7a8fa8"]
+  }
+}
