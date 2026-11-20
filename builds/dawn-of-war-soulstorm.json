@@ -1,0 +1,20 @@
+{
+  "format": 18,
+  "id": "dawn-of-war-soulstorm",
+  "title": "Foundation Build",
+  "version": "1.0.0",
+  "authors": [{ "name": "hkyss" }],
+  "license": "GPL-3.0",
+  "description": {
+    "en": "The original Soulstorm, untouched. A clean start for your own version of the war in the 41st millennium.",
+    "ru": "Оригинальный Soulstorm без изменений. Чистый старт для вашей собственной версии войны в 41-м тысячелетии."
+  },
+  "category": "advanced",
+  "gameId": "dawn-of-war-soulstorm",
+  "folder": "Foundation Build",
+  "art": {
+    "monogram": "SS",
+    "tile": "linear-gradient(140deg, #8a2a22 0%, #2a1412 100%)",
+    "glow": ["#d0573c", "#e8b04a", "#7a8fa8"]
+  }
+}
