@@ -1,0 +1,77 @@
+{
+  "format": 18,
+  "id": "dawn-of-war-soulstorm-complete",
+  "title": "Soulstorm Unbound",
+  "version": "1.1.0",
+  "authors": [{ "name": "hkyss" }],
+  "license": "GPL-3.0",
+  "description": {
+    "en": "Soulstorm Unbound takes the brakes off Warhammer 40,000 warfare. Send wave after wave of soldiers and war machines at the enemy, bury their defences under your numbers and let battles grow as large as your economy allows. For once, the battlefield looks as vast as the lore says it should.",
+    "ru": "Soulstorm Unbound снимает тормоза с войны в Warhammer 40,000. Гоните на врага волну за волной, заваливайте его оборону числом и раздувайте сражения до масштабов, которые выдержит ваша экономика. Наконец-то поле боя выглядит таким же огромным, как в лоре."
+  },
+  "category": "readyToPlay",
+  "gameId": "dawn-of-war-soulstorm",
+  "folder": "Soulstorm Unbound",
+  "art": {
+    "monogram": "SU",
+    "tile": "linear-gradient(140deg, #a8452a 0%, #2a1412 100%)",
+    "glow": ["#e8743c", "#e8b04a", "#7a8fa8"]
+  },
+  "mods": [
+    {
+      "name": "hkyss - Soulstorm Mod Merger",
+      "nexusId": 395,
+      "file": "hkyss Soulstorm Mod Merger 1.0",
+      "version": "1.0",
+      "target": "manager",
+      "expect": ["plugins/soulstorm_merge/__init__.py"]
+    },
+    {
+      "name": "hkyss - Skip Intro",
+      "nexusId": 397,
+      "file": "hkyss Skip Intro 1.0",
+      "version": "1.0",
+      "expect": ["Engine/Data/wxp_startup_movies.lua"]
+    },
+    {
+      "name": "hkyss - Fast Armies",
+      "nexusId": 396,
+      "file": "hkyss Fast Armies 1.0",
+      "version": "1.0",
+      "expect": ["DXP2/Data/attrib/ebps/races/tau/troops/tau_vespid_auxiliary.rgd"]
+    },
+    {
+      "name": "hkyss - Fast Buildings",
+      "nexusId": 398,
+      "file": "hkyss Fast Buildings 1.0",
+      "version": "1.0",
+      "expect": ["DXP2/Data/attrib/research/squad_cap_research_2.rgd"]
+    },
+    {
+      "name": "hkyss - Builder Start",
+      "nexusId": 399,
+      "file": "hkyss Builder Start 1.0",
+      "version": "1.0",
+      "expect": ["DXP2/Data/scar/winconditions/builder_start.scar"]
+    },
+    {
+      "name": "hkyss - No Army Limit",
+      "nexusId": 393,
+      "file": "hkyss No Army Limit 1.0",
+      "version": "1.0",
+      "expect": ["DXP2/Data/attrib/ebps/races/guard/structures/guard_hq.rgd"]
+    }
+  ],
+  "profiles": [
+    {
+      "name": "Base",
+      "mods": [
+        "hkyss - Skip Intro",
+        "hkyss - Fast Armies",
+        "hkyss - Fast Buildings",
+        "hkyss - Builder Start",
+        "hkyss - No Army Limit"
+      ]
+    }
+  ]
+}

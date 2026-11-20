@@ -1,0 +1,45 @@
+name: Submit a build
+description: Offer a build you made in Teyra for the catalog.
+title: "Submit "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use **Offer for the catalog** on your build in Teyra, or `teyra-cli submit <build> <file.json>`. Teyra checks the build, saves the file and opens this form with the game and build filled in. Attach that file below.
+
+        The owner reads the file, checks what it downloads and runs, and adds it to the catalog by hand. A build that replaces one already in the catalog needs a higher `version`.
+  - type: input
+    id: game
+    attributes:
+      label: Game
+      description: The game's id, such as `skyrim-se`.
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: Build id
+      description: The `id` in the file. For the next version of a catalog build it is that build's id.
+    validations:
+      required: true
+  - type: textarea
+    id: about
+    attributes:
+      label: What the build is
+      description: Who it is for, what it changes, and what you tested.
+    validations:
+      required: true
+  - type: textarea
+    id: file
+    attributes:
+      label: Build file
+      description: Drag the saved `.json` file here.
+    validations:
+      required: true
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Terms
+      options:
+        - label: I wrote this build or have the right to share it, and it may be published under GPL-3.0 like the rest of the catalog.
+          required: true
