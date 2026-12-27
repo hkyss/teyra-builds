@@ -2,7 +2,7 @@
   "format": 18,
   "id": "fallout-nv-reborn",
   "title": "Mojave Reborn",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "authors": [{ "name": "hkyss" }],
   "license": "GPL-3.0",
   "description": {
@@ -722,8 +722,9 @@
     },
     {
       "name": "hNVSE",
-      "nexusId": 85748,
-      "file": "hNVSE",
+      "url": "https://github.com/DuncanWasHere/hNVSE/releases/download/1.2/hNVSE.zip",
+      "sha256": "86a416d7a2bcd927296702e4ffc22923c1ee28e4244869a35d60090c87cf5176",
+      "archive": "hNVSE.zip",
       "expect": [
         "NVSE/Plugins/hNVSE.dll"
       ]
@@ -2838,22 +2839,6 @@
       "file": "Simple Harder Credit Check and Passport",
       "expect": [
         "Simple Harder Credit Check.esm"
-      ]
-    },
-    {
-      "name": "Bad Touch NVSE",
-      "nexusId": 83782,
-      "file": "Bad Touch NVSE",
-      "expect": [
-        "Bad Touch.esm"
-      ]
-    },
-    {
-      "name": "Bad Touch NVSE - Minimalist Preset",
-      "nexusId": 83782,
-      "file": "Bad Touch NVSE - Minimalist Preset",
-      "expect": [
-        "Keywords/Bad Touch.ini"
       ]
     },
     {
@@ -5765,8 +5750,6 @@
         "Titans of The New West RU",
         "PAVE TOTNW Patch",
         "Simple Harder Credit Check and Passport",
-        "Bad Touch NVSE",
-        "Bad Touch NVSE - Minimalist Preset",
         "Trap Tweaks NV",
         "Trap Tweaks NV RU",
         "Enhanced Movement",
@@ -6112,7 +6095,6 @@
         "Lightweight Strip Overhaul.esm",
         "fcmp.esm",
         "CompanionInventoryBonus.esm",
-        "Bad Touch.esm",
         "fcgp.esp",
         "Vikki and Vance Improvements.esm",
         "Lootable Vanilla Statics.esm",
@@ -6621,8 +6603,6 @@
         "Titans of The New West RU",
         "PAVE TOTNW Patch",
         "Simple Harder Credit Check and Passport",
-        "Bad Touch NVSE",
-        "Bad Touch NVSE - Minimalist Preset",
         "Trap Tweaks NV",
         "Trap Tweaks NV RU",
         "Enhanced Movement",
@@ -6973,7 +6953,6 @@
         "Lightweight Strip Overhaul.esm",
         "fcmp.esm",
         "CompanionInventoryBonus.esm",
-        "Bad Touch.esm",
         "fcgp.esp",
         "Vikki and Vance Improvements.esm",
         "Lootable Vanilla Statics.esm",
