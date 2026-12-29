@@ -2,7 +2,7 @@
   "format": 18,
   "id": "norland-complete",
   "title": "Heirs of Norland",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "authors": [{ "name": "hkyss" }],
   "license": "GPL-3.0",
   "description": {
@@ -36,29 +36,29 @@
     {
       "name": "hkyss - Mod Configuration Menu",
       "nexusId": 7,
-      "file": "hkyss Mod Configuration Menu 1.6",
-      "version": "1.6",
+      "file": "hkyss Mod Configuration Menu 1.7",
+      "version": "1.7",
       "expect": ["hkyss - Mod Configuration Menu/mod.json", "NLSE/Plugins/mcm.dll"]
     },
     {
       "name": "hkyss - Peasant Families",
       "nexusId": 8,
-      "file": "hkyss Peasant Families 1.1.2",
-      "version": "1.1.2",
+      "file": "hkyss Peasant Families 1.2.0",
+      "version": "1.2.0",
       "expect": ["hkyss - Peasant Families/mod.json", "NLSE/Plugins/families.dll"]
     },
     {
       "name": "hkyss - Room to Grow",
       "nexusId": 9,
-      "file": "hkyss Room To Grow 1.0",
-      "version": "1.0",
+      "file": "hkyss Room to Grow 1.1",
+      "version": "1.1",
       "expect": ["hkyss - Room to Grow/mod.json"]
     },
     {
       "name": "hkyss - Your Own Limits",
       "nexusId": 10,
-      "file": "hkyss Your Own Limits 1.0",
-      "version": "1.0",
+      "file": "hkyss Your Own Limits 1.1",
+      "version": "1.1",
       "expect": ["hkyss - Your Own Limits/mod.json", "NLSE/Plugins/realm.dll"]
     },
     {
