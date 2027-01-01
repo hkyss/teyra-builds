@@ -176,7 +176,7 @@
       "default": null
     },
     "format": {
-      "const": 20
+      "const": 22
     }
   },
   "additionalProperties": false,
@@ -442,7 +442,16 @@
         "title": {
           "type": "string"
         },
+        "mod": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
         "executable": {
+          "type": "string"
+        },
+        "arguments": {
           "type": "string"
         }
       },
@@ -456,6 +465,7 @@
       "type": "string",
       "enum": [
         "plain",
+        "dated",
         "starred",
         "none"
       ]

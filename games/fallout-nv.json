@@ -1,5 +1,5 @@
 {
-  "format": 20,
+  "format": 22,
   "id": "fallout-nv",
   "title": "Fallout: New Vegas",
   "folder": "Fallout New Vegas",
@@ -37,7 +37,7 @@
       "sha256": "e6376efd87fd5ddd95aee959405e8f067afa526ea6c2c0c5aa03c5108bf4a815",
       "gameName": "New Vegas",
       "launcher": { "title": "NVSE", "executable": "nvse_loader.exe" },
-      "pluginList": "plain",
+      "pluginList": "dated",
       "profileSettings": { "General": { "LocalSaves": "true", "LocalSettings": "true", "AutomaticArchiveInvalidation": "false" } },
       "editions": { "steam": "Steam", "gog": "GOG", "epic": "Epic Games" }
     },
