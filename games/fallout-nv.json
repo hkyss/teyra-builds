@@ -9,7 +9,18 @@
     "systems": ["windows"],
     "nexusDomain": "newvegas",
     "options": [
-      { "id": "language", "kind": "language", "values": ["english", "french", "german", "italian", "spanish", "czech", "polish", "russian"], "default": "english" }
+      { "id": "language", "kind": "language", "values": ["english", "french", "german", "italian", "spanish", "czech", "polish", "russian"], "default": "english" },
+      {
+        "id": "display",
+        "kind": "choice",
+        "values": ["window", "fullscreen"],
+        "default": "window",
+        "title": { "en": "Display mode", "ru": "Режим экрана" },
+        "labels": {
+          "window": { "en": "Window", "ru": "В окне" },
+          "fullscreen": { "en": "Full screen", "ru": "На весь экран" }
+        }
+      }
     ],
     "languageNames": {
       "czech": "CZECH",
@@ -58,7 +69,8 @@
         { "name": "GECKPrefs.ini" }
       ],
       "settings": [
-        { "file": "FalloutPrefs.ini", "section": "Display", "key": "bFull Screen", "value": "0", "initialOnly": true },
+        { "file": "FalloutPrefs.ini", "section": "Display", "key": "bFull Screen", "value": "0", "when": { "display": ["window"] } },
+        { "file": "FalloutPrefs.ini", "section": "Display", "key": "bFull Screen", "value": "1", "when": { "display": ["fullscreen"] } },
         { "file": "FalloutPrefs.ini", "section": "Display", "key": "iSize W", "value": "{screen.width}", "initialOnly": true },
         { "file": "FalloutPrefs.ini", "section": "Display", "key": "iSize H", "value": "{screen.height}", "initialOnly": true },
         { "file": "FalloutPrefs.ini", "section": "Display", "key": "sD3DDevice", "value": "\"{screen.adapter}\"" }

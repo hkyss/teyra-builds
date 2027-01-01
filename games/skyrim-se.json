@@ -9,7 +9,19 @@
     "systems": ["windows"],
     "nexusDomain": "skyrimspecialedition",
     "options": [
-      { "id": "language", "kind": "language", "values": ["english", "french", "german", "italian", "spanish", "polish", "russian", "japanese", "tchinese"], "default": "english" }
+      { "id": "language", "kind": "language", "values": ["english", "french", "german", "italian", "spanish", "polish", "russian", "japanese", "tchinese"], "default": "english" },
+      {
+        "id": "display",
+        "kind": "choice",
+        "values": ["borderless", "window", "fullscreen"],
+        "default": "borderless",
+        "title": { "en": "Display mode", "ru": "Режим экрана" },
+        "labels": {
+          "borderless": { "en": "Borderless window", "ru": "Окно без рамки" },
+          "window": { "en": "Window", "ru": "В окне" },
+          "fullscreen": { "en": "Full screen", "ru": "На весь экран" }
+        }
+      }
     ],
     "languageNames": {
       "english": "ENGLISH",
@@ -60,8 +72,10 @@
       ],
       "settings": [
         { "file": "Skyrim.ini", "section": "General", "key": "sLanguage", "value": "{game.language}" },
-        { "file": "SkyrimPrefs.ini", "section": "Display", "key": "bFull Screen", "value": "0", "initialOnly": true },
-        { "file": "SkyrimPrefs.ini", "section": "Display", "key": "bBorderless", "value": "1", "initialOnly": true },
+        { "file": "SkyrimPrefs.ini", "section": "Display", "key": "bFull Screen", "value": "0", "when": { "display": ["borderless", "window"] } },
+        { "file": "SkyrimPrefs.ini", "section": "Display", "key": "bFull Screen", "value": "1", "when": { "display": ["fullscreen"] } },
+        { "file": "SkyrimPrefs.ini", "section": "Display", "key": "bBorderless", "value": "1", "when": { "display": ["borderless"] } },
+        { "file": "SkyrimPrefs.ini", "section": "Display", "key": "bBorderless", "value": "0", "when": { "display": ["window", "fullscreen"] } },
         { "file": "SkyrimPrefs.ini", "section": "Display", "key": "iSize W", "value": "{screen.width}", "initialOnly": true },
         { "file": "SkyrimPrefs.ini", "section": "Display", "key": "iSize H", "value": "{screen.height}", "initialOnly": true }
       ],
