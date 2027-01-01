@@ -2,7 +2,7 @@
   "format": 22,
   "id": "norland-complete",
   "title": "Heirs of Norland",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "authors": [{ "name": "hkyss" }],
   "license": "GPL-3.0",
   "description": {
@@ -57,8 +57,8 @@
     {
       "name": "hkyss - Your Own Limits",
       "nexusId": 10,
-      "file": "hkyss Your Own Limits 1.1",
-      "version": "1.1",
+      "file": "hkyss Your Own Limits 1.2",
+      "version": "1.2",
       "expect": ["hkyss - Your Own Limits/mod.json", "NLSE/Plugins/realm.dll"]
     },
     {
@@ -71,8 +71,8 @@
     {
       "name": "hkyss - Cheats",
       "nexusId": 13,
-      "file": "hkyss Cheats 1.4",
-      "version": "1.4",
+      "file": "hkyss Cheats 1.5",
+      "version": "1.5",
       "expect": ["hkyss - Cheats/mod.json", "NLSE/Plugins/cheats.dll"]
     }
   ],
