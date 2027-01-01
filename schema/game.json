@@ -43,7 +43,7 @@
       "default": {}
     },
     "format": {
-      "const": 22
+      "const": 23
     }
   },
   "additionalProperties": false,
@@ -928,6 +928,15 @@
         "name": {
           "type": "string"
         },
+        "target": {
+          "$ref": "#/$defs/IniTarget"
+        },
+        "path": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
         "seed": {
           "type": "array",
           "items": {
@@ -948,6 +957,14 @@
       "additionalProperties": false,
       "required": [
         "name"
+      ]
+    },
+    "IniTarget": {
+      "type": "string",
+      "enum": [
+        "profile",
+        "game",
+        "manager"
       ]
     },
     "IniSetting": {
