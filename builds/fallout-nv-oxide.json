@@ -2,14 +2,13 @@
   "format": 22,
   "id": "fallout-nv-oxide",
   "title": "Oxide Build",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "folder": "Oxide Build",
   "gameId": "fallout-nv",
   "category": "advanced",
-  "inDevelopment": true,
   "description": {
-    "en": "New Vegas on nv-rs, an engine rewritten in Rust. This is a base for your own mods, without script extender plugins that the new engine cannot load.",
-    "ru": "New Vegas на nv-rs, движке, переписанном на Rust. Это основа для ваших модов, без плагинов script extender, которые новый движок не загружает."
+    "en": "New Vegas on nv-rs, an engine rewritten in Rust, with the unofficial patch and no other mods. It is a base for your own. The engine has xNVSE, JIP LN NVSE, JohnnyGuitar NVSE and UI Organizer built in and loads no other script extender plugins. It is young and still has bugs.",
+    "ru": "New Vegas на nv-rs, движке, переписанном на Rust, с неофициальным патчем и без других модов. Это основа для ваших. В движок встроены xNVSE, JIP LN NVSE, JohnnyGuitar NVSE и UI Organizer, другие плагины script extender он не загружает. Движок молодой, ошибки в нём ещё есть."
   },
   "art": {
     "monogram": "OX",
@@ -17,5 +16,57 @@
     "glow": ["#e07a45", "#a83e22", "#e8b48a"]
   },
   "authors": [{ "name": "hkyss" }],
-  "license": "GPL-3.0"
+  "license": "GPL-3.0",
+  "options": [
+    {
+      "id": "language",
+      "kind": "language",
+      "values": ["english", "french", "german", "italian", "spanish"],
+      "default": "english",
+      "followsStore": true
+    }
+  ],
+  "manager": {
+    "launcher": {
+      "title": "nv-rs",
+      "mod": "nv-rs",
+      "executable": "nv-rs/Play.exe",
+      "arguments": "--mod-manager --game \"{game.folder}\""
+    }
+  },
+  "mods": [
+    {
+      "name": "nv-rs",
+      "url": "https://github.com/slaterain/nv-rs/releases/download/v1.1/nv-rs-1.1-windows-x64.zip",
+      "sha256": "78e026aaa2dc44449fd7b7b706939aa663327733f10f8d201026c44816dda198",
+      "target": "manager",
+      "place": [{ "from": "nv-rs-preview-1.1-windows-x64", "to": "nv-rs" }],
+      "expect": ["nv-rs/Play.exe", "nv-rs/app/FalloutNV.exe"]
+    },
+    {
+      "name": "Yukichigai Unofficial Patch",
+      "nexusId": 51664,
+      "file": "YUP - Base Game and All DLC",
+      "expect": ["YUP - Base Game + All DLC.esm"]
+    }
+  ],
+  "profiles": [
+    {
+      "name": "Base",
+      "mods": ["Yukichigai Unofficial Patch"],
+      "plugins": [
+        "FalloutNV.esm",
+        "DeadMoney.esm",
+        "HonestHearts.esm",
+        "OldWorldBlues.esm",
+        "LonesomeRoad.esm",
+        "GunRunnersArsenal.esm",
+        "ClassicPack.esm",
+        "MercenaryPack.esm",
+        "TribalPack.esm",
+        "CaravanPack.esm",
+        "YUP - Base Game + All DLC.esm"
+      ]
+    }
+  ]
 }
