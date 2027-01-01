@@ -60,7 +60,8 @@
       "settings": [
         { "file": "FalloutPrefs.ini", "section": "Display", "key": "bFull Screen", "value": "0", "initialOnly": true },
         { "file": "FalloutPrefs.ini", "section": "Display", "key": "iSize W", "value": "{screen.width}", "initialOnly": true },
-        { "file": "FalloutPrefs.ini", "section": "Display", "key": "iSize H", "value": "{screen.height}", "initialOnly": true }
+        { "file": "FalloutPrefs.ini", "section": "Display", "key": "iSize H", "value": "{screen.height}", "initialOnly": true },
+        { "file": "FalloutPrefs.ini", "section": "Display", "key": "sD3DDevice", "value": "\"{screen.adapter}\"" }
       ]
     },
     "profiles": [{ "name": "Base", "mods": [] }]
