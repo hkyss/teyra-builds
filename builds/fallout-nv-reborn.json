@@ -1,5 +1,5 @@
 {
-  "format": 18,
+  "format": 20,
   "id": "fallout-nv-reborn",
   "title": "Mojave Reborn",
   "version": "1.0.1",
@@ -10,6 +10,7 @@
     "ru": "Mojave Reborn делает New Vegas суровым и живым одновременно. Пустошь скупее на крышки и второй шанс, каждый бой имеет вес, а мир вокруг двигается и звучит как место, ради которого всё ещё стоит воевать."
   },
   "category": "readyToPlay",
+  "inDevelopment": true,
   "gameId": "fallout-nv",
   "folder": "Mojave Reborn",
   "options": [

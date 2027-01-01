@@ -1,6 +1,6 @@
 {
-  "format": 18,
-  "id": "fallout-nv",
+  "format": 20,
+  "id": "fallout-nv-fb",
   "title": "Foundation Build",
   "version": "1.0.0",
   "authors": [{ "name": "hkyss" }],

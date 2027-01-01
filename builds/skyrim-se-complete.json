@@ -1,5 +1,5 @@
 {
-  "format": 18,
+  "format": 20,
   "id": "skyrim-se-complete",
   "title": "Skyrim Complete",
   "version": "0.2.0",
@@ -10,6 +10,7 @@
     "ru": "Ещё в разработке. Пока не выпущена."
   },
   "category": "readyToPlay",
+  "inDevelopment": true,
   "gameId": "skyrim-se",
   "folder": "Skyrim Complete",
   "options": [

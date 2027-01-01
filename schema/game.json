@@ -43,7 +43,7 @@
       "default": {}
     },
     "format": {
-      "const": 19
+      "const": 20
     }
   },
   "additionalProperties": false,

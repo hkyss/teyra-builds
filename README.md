@@ -45,12 +45,13 @@ Teyra refuses a build that removes an item the list doesn't have or names one it
 
 An empty build a player starts in Teyra is made from the defaults alone, so they need what every build needs: at least `systems`, `nexusDomain`, `game`, `manager` and one profile. A game whose defaults lack any of these offers no empty build.
 
-`defaults` take any build field except these, which belong to each build alone: `id`, `title`, `version`, `folder`, `gameId`, `category`, `description`, `art`, `authors`, `license` and `basedOn`. `schema/build.json` describes a build after the merge.
+`defaults` take any build field except these, which belong to each build alone: `id`, `title`, `version`, `folder`, `gameId`, `category`, `description`, `art`, `authors`, `license`, `basedOn` and `inDevelopment`. `schema/build.json` describes a build after the merge.
 
 The schema lists every field. A few need more than their name:
 
 - `folder` is where the build goes inside the game's folder. Two builds of one game cannot share it.
 - `category`: `advanced` is a base for your own mods, `readyToPlay` is played as it is.
+- `inDevelopment`: `true` for a build that is not finished. Teyra lists it as in development and does not install it. Leave the key out once the build is ready.
 - INI values and user settings may use `{screen.width}`, `{screen.height}`, `{game.language}`, `{game.locale}` and `{option.<id>}`. A setting that uses the language or the locale is not written when the build has no language option.
 - `languageNames` says how the game spells each language, which is what `{game.language}` is filled with. A language that is not listed is filled in as its Steam name.
 - `game` holds the game's `executable` and the `version` a build expects to find. When a store sells another version or names the file differently, `game.stores` says so for that store, and the rest comes from the common values: `"game": { "executable": "SkyrimSE.exe", "version": "1.7.104.0", "stores": { "gog": { "version": "1.6.1179.0" } } }`. Teyra checks the copy against the values of the store it came from.

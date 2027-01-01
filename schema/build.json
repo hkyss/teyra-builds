@@ -30,6 +30,9 @@
         "$ref": "#/$defs/System"
       }
     },
+    "inDevelopment": {
+      "type": "boolean"
+    },
     "options": {
       "type": "array",
       "items": {
@@ -173,7 +176,7 @@
       "default": null
     },
     "format": {
-      "const": 19
+      "const": 20
     }
   },
   "additionalProperties": false,

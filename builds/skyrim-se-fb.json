@@ -1,6 +1,6 @@
 {
-  "format": 18,
-  "id": "skyrim-se",
+  "format": 20,
+  "id": "skyrim-se-fb",
   "title": "Foundation Build",
   "version": "1.0.0",
   "authors": [{ "name": "hkyss" }],
