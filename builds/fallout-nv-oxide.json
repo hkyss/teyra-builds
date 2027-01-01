@@ -1,0 +1,21 @@
+{
+  "format": 20,
+  "id": "fallout-nv-oxide",
+  "title": "Oxide Build",
+  "version": "0.1.0",
+  "folder": "Oxide Build",
+  "gameId": "fallout-nv",
+  "category": "advanced",
+  "inDevelopment": true,
+  "description": {
+    "en": "New Vegas on nv-rs, an engine rewritten in Rust. This is a base for your own mods, without script extender plugins that the new engine cannot load.",
+    "ru": "New Vegas на nv-rs, движке, переписанном на Rust. Это основа для ваших модов, без плагинов script extender, которые новый движок не загружает."
+  },
+  "art": {
+    "monogram": "OX",
+    "tile": "linear-gradient(140deg, #b5532a 0%, #2b1a17 100%)",
+    "glow": ["#e07a45", "#a83e22", "#e8b48a"]
+  },
+  "authors": [{ "name": "hkyss" }],
+  "license": "GPL-3.0"
+}
